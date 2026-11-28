@@ -1,42 +1,41 @@
-<svg fill="none" viewBox="0 0 200 50" width="200" height="50" xmlns="http://w3.org">
+<svg fill="none" viewBox="0 0 250 50" width="250" height="50" xmlns="http://w3.org">
   <foreignObject width="100%" height="100%">
     <div xmlns="http://w3.org">
       <style>
-        .container {
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          height: 50px;
+        .typewriter-container {
+          display: inline-block;
         }
         .typewriter-text {
           font-family: monospace;
           font-size: 2rem;
-          color: #58a6ff; /* Visible in both Light and Dark mode */
+          color: #ffffff;
           overflow: hidden;
-          border-right: 3px solid #58a6ff;
+          border-right: 3px solid #ffffff; /* Cursor */
           white-space: nowrap;
+          margin: 0 auto;
           letter-spacing: 0.1em;
-          /* Width accounts for 4 characters ("text") + (4 * 0.1em) */
-          width: calc(4ch + 0.4em);
+          /* Width accounts for 6 characters + (6 * 0.1em letter-spacing) */
+          width: calc(6ch + 0.6em); 
           animation: 
-            typing 0.8s steps(4, end),
+            typing 0.8s steps(6, end),
             blink-caret 0.75s step-end infinite;
         }
 
         @keyframes typing {
           from { width: 0; }
-          to { width: calc(4ch + 0.4em); }
+          to { width: calc(6ch + 0.6em); }
         }
 
         @keyframes blink-caret {
           from, to { border-color: transparent; }
-          50% { border-color: #58a6ff; }
+          50% { border-color: #ffffff; }
         }
       </style>
 
-      <div class="container">
+      <div class="typewriter-container">
         <div class="typewriter-text">text</div>
       </div>
     </div>
   </foreignObject>
 </svg>
+
